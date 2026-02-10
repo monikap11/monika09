@@ -1,0 +1,17 @@
+<html>
+<head>
+<title> Practical </title>
+</head>
+<body bgcolor = "Green">
+<header>
+<h1> First Year </h1>
+</header>
+<p> Computer Science Student <br>
+<b>Web designing </b> is <i> good </i> subject <br>
+<u> Note </u>
+</p>
+<footer>
+<p> Thanks you Monika Pardhi CS25094 </p>
+</footer>
+</body>
+</html>
